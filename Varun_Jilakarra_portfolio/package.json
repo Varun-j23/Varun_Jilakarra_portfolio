@@ -1,0 +1,7 @@
+{
+  "name": "varun-jilakarra-portfolio",
+  "version": "2.0.0",
+  "private": true,
+  "type": "module",
+  "description": "Full-stack personal portfolio for Varun Jilakarra hosted on Vercel"
+}
